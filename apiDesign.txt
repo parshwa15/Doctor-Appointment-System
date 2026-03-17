@@ -1,0 +1,28 @@
+Patient : 
+    GET /api/patients/ - Get all patients -> Admin only
+    GET /api/patients/:id - Get patient specific ID -> Admin and the patient themselves
+    POST /api/patients/ - Create a new patient -> Admin only
+    PUT /api/patients/:id - Update patient information -> Admin and the patient themselves
+    DELETE /api/patients/:id - Delete a patient -> Admin only
+
+Doctor :
+    GET /api/doctors/ - Get all doctors -> Admin only
+    GET /api/doctors/:id - Get doctor specific ID -> Admin and the doctor themselves
+    POST /api/doctors/ - Create a new doctor -> Admin only
+    PUT /api/doctors/:id - Update doctor information -> Admin and the doctor themselves
+    DELETE /api/doctors/:id - Delete a doctor -> Admin only
+
+Appointment :
+    GET /api/appointments/ - Get all appointments -> Admin only
+    GET /api/appointments/:id - Get appointment specific ID -> Admin, the patient, and the doctor involved
+    POST /api/appointments/ - Create a new appointment -> Admin, the patient, and the doctor involved
+    PUT /api/appointments/:id - Update appointment information -> Admin, the patient, and the doctor involved
+    DELETE /api/appointments/:id - Delete an appointment -> Admin, the patient, and the doctor involved
+
+Aauthentication :
+    POST /api/auth/register - Register a new user (patient or doctor) -> Public
+    POST /api/auth/login - Login a user -> Public
+    POST /api/auth/logout - Logout a user -> (invalid JWT token) -> Authenticated users only
+
+
+

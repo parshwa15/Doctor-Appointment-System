@@ -1,0 +1,5 @@
+// insert node_modules and .env in .gitignore
+# Node modules
+node_modules
+# Environment variables
+.env
