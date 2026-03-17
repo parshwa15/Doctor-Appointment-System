@@ -1,0 +1,38 @@
+Patient Collection: :
+    -id(ObjectId)
+    -name(String)
+    -email(String)
+    -age(Number)
+    -contactNumber(String)
+    -password(String)
+    -role(string : "patient")
+    -address(String)
+    -createdAt(Date)
+    -updatedAt(Date)
+
+Doctor Collection: : 
+    -id(ObjectId)
+    -name(String)
+    -email(String)
+    -age(Number)
+    -contactNumber(String)
+    -password(String)
+    -role(string : "doctor")
+    -specialization(String)
+    -experience(Number) // Years of experience
+    -TimeSlots : 
+               : AvailableTimeSlots : (array of Strings )
+               : BookedTimeSlots : (Array of Strings)
+    -address(String)
+    -createdAt(Date)
+    -updatedAt(Date)
+
+Appointment Collection: :
+    -id(ObjectId)
+    -patientId(ObjectId) // Reference to Patient Collection
+    -doctorId(ObjectId) // Reference to Doctor Collection
+    -appointmentDate(Date)
+    -appointmentTime(String) // e.g., "10:00 AM"
+    -status(String) // "scheduled", "completed", "cancelled"
+    -createdAt(Date)
+    -updatedAt(Date)
